@@ -1,0 +1,163 @@
+/* General Styling */ 
+* { 
+margin: 0; 
+padding: 0; 
+box-sizing: border-box; 
+} 
+body { 
+font-family: Arial, sans-serif; 
+background-color: #f1f5f9; 
+color: #333; 
+} 
+/* Header */ 
+header { 
+background-color: #172554; 
+color: white; 
+text-align: center; 
+padding: 30px; 
+} 
+/* Common Card */ 
+.card { 
+background-color: white; 
+padding: 30px; 
+border-radius: 15px; 
+box-shadow: 
+0 5px 15px rgba(0,0,0,0.1); 
+    text-align: center; 
+    margin: 25px auto; 
+    max-width: 450px; 
+} 
+ 
+/* Profile Card */ 
+.profile .avatar { 
+    width: 90px; 
+    height: 90px; 
+    background-color: #7c3aed; 
+    color: white; 
+ 
+    border-radius: 50%; 
+ 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+ 
+    font-size: 35px; 
+    margin: 0 auto 15px; 
+} 
+ 
+/* Product Card */ 
+.product-image { 
+    height: 150px; 
+    background: linear-gradient( 
+        135deg, 
+        #2563eb, 
+        #9333ea 
+    ); 
+ 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+ 
+    color: white; 
+    border-radius: 12px; 
+margin-bottom: 20px; 
+} 
+/* Pricing Card */ 
+.pricing h1 { 
+color: #7c3aed; 
+margin: 15px 0; 
+} 
+.pricing ul { 
+list-style: none; 
+margin: 20px 0; 
+} 
+.pricing li { 
+padding: 8px; 
+} 
+/* Buttons */ 
+button { 
+background-color: #2563eb; 
+color: white; 
+border: none; 
+padding: 12px 22px; 
+border-radius: 8px; 
+margin-top: 15px; 
+cursor: pointer; 
+} 
+button:hover { 
+background-color: #7c3aed; 
+} 
+/* Bento Grid Section */ 
+.bento-section { 
+padding: 50px 8%; 
+text-align: center; 
+} 
+.bento-section h2 { 
+margin-bottom: 25px; 
+} 
+.bento-grid { 
+display: grid; 
+grid-template-columns: repeat(3, 1fr); 
+grid-template-rows: repeat(2, 180px); 
+gap: 20px; 
+} 
+/* Bento Items */ 
+.bento-item { 
+padding: 30px; 
+border-radius: 15px; 
+color: white; 
+display: flex; 
+flex-direction: column; 
+justify-content: center; 
+align-items: center; 
+} 
+/* Large Box */ 
+.large { 
+background-color: #2563eb; 
+grid-column: span 2; 
+} 
+/* Small Boxes */ 
+.small { 
+background-color: #7c3aed; 
+} 
+ 
+/* Medium Boxes */ 
+.medium { 
+    background-color: #0f766e; 
+} 
+ 
+/* Footer */ 
+footer { 
+    background-color: #172554; 
+    color: white; 
+    text-align: center; 
+    padding: 25px; 
+} 
+ 
+/* Responsive Design */ 
+@media (max-width: 768px) { 
+ 
+    .bento-grid { 
+        grid-template-columns: repeat(2, 1fr); 
+        grid-template-rows: auto; 
+    } 
+ 
+    .large { 
+        grid-column: span 2; 
+    } 
+ 
+} 
+ 
+@media (max-width: 480px) { 
+ 
+    .bento-grid { 
+        grid-template-columns: 1fr; 
+    } 
+ 
+    .large { 
+        grid-column: span 1; 
+} 
+.card { 
+margin: 20px; 
+} 
+} 

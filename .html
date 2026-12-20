@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Modern Landing Page</title>
+
+    <!-- Internal CSS -->
+    <style>
+
+        /* Basic Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        /* Header */
+        header {
+            background-color: #222;
+            padding: 20px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            color: white;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 25px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav ul li a:hover {
+            color: #00d4ff;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-color: #34495e;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background-color: #00bcd4;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        /* Content Sections */
+        .content {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .content h2 {
+            margin-bottom: 20px;
+            color: #34495e;
+        }
+
+        .content p {
+            margin-bottom: 15px;
+        }
+
+        /* Services */
+        article {
+            background-color: white;
+            padding: 25px;
+            margin: 15px auto;
+            width: 60%;
+            border-radius: 8px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+
+            nav {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav ul {
+                gap: 15px;
+            }
+
+            nav ul li {
+                margin-left: 0;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+            }
+
+            article {
+                width: 90%;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+
+        <nav>
+
+            <h2>MyWebsite</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+
+            <h1>Welcome to My Website</h1>
+
+            <p>
+                Create beautiful websites using HTML5 and CSS3.
+                Learn web development with simple examples.
+            </p>
+
+            <a href="#about" class="btn">Explore More</a>
+
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="content">
+
+            <h2>About Us</h2>
+
+            <p>
+                We create modern and responsive websites
+                using the latest web technologies.
+            </p>
+
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="content">
+
+            <h2>Our Services</h2>
+
+            <article>
+                <h3>Web Design</h3>
+                <p>Creating beautiful website designs.</p>
+            </article>
+
+            <article>
+                <h3>Web Development</h3>
+                <p>Building responsive websites.</p>
+            </article>
+
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="content">
+
+            <h2>Contact Us</h2>
+
+            <p>Email: example@gmail.com</p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>© 2026 MyWebsite. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>

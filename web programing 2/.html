@@ -1,0 +1,183 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Responsive Website</title>
+
+    <style>
+
+        /* Mobile First Design */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        /* Navigation */
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            background-color: #222;
+            color: rgb(208, 40, 40);
+        }
+
+        nav ul {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        /* Hero Section */
+
+        .hero {
+            background-color: #e0eaff;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .hero h1 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 1rem;
+        }
+
+        /* Cards Grid */
+
+        .container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            padding: 30px;
+        }
+
+        .card {
+            background-color: #f2f2f2;
+            padding: 30px;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        .card h2 {
+            margin-bottom: 10px;
+        }
+
+        /* Tablet */
+
+        @media (min-width: 600px) {
+
+            .container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+        }
+
+        /* Laptop */
+
+        @media (min-width: 900px) {
+
+            .container {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+        }
+
+        /* Desktop */
+
+        @media (min-width: 1200px) {
+
+            .container {
+                grid-template-columns: repeat(4, 1fr);
+            }
+
+        }
+
+        /* Small Mobile Navigation */
+
+        @media (max-width: 400px) {
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                gap: 10px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>MyWebsite</h2>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <h1>Welcome to My Website</h1>
+
+        <p>
+            Learn HTML, CSS and Responsive Web Design.
+        </p>
+
+    </section>
+
+    <!-- Cards Section -->
+    <section class="container">
+
+        <div class="card">
+            <h2>HTML</h2>
+            <p>Learn website structure.</p>
+        </div>
+
+        <div class="card">
+            <h2>CSS</h2>
+            <p>Learn website styling.</p>
+        </div>
+
+        <div class="card">
+            <h2>JavaScript</h2>
+            <p>Learn website functionality.</p>
+        </div>
+
+        <div class="card">
+            <h2>React</h2>
+            <p>Learn frontend development.</p>
+        </div>
+
+    </section>
+
+</body>
+</html>
+```

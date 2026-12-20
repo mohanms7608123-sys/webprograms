@@ -1,0 +1,144 @@
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+} 
+ 
+body { 
+    font-family: Arial, sans-serif; 
+    line-height: 1.6; 
+    background-color: #f5f7fb; 
+} 
+ 
+/* Header */ 
+.header { 
+    background-color: #172554; 
+    color: white; 
+    padding: 20px 5%; 
+ 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+} 
+ 
+.header nav a { 
+    color: white; 
+    text-decoration: none; 
+    margin-left: 20px; 
+} 
+ 
+/* Hero */ 
+.hero { 
+    text-align: center; 
+    padding: 10vh 5%; 
+    background: linear-gradient( 
+        135deg, 
+        #2563eb, 
+        #7c3aed 
+    ); 
+    color: white; 
+} 
+ 
+.hero h2 { 
+    font-size: 2.5rem; 
+    margin-bottom: 15px; 
+} 
+ 
+.hero button { 
+    margin-top: 20px; 
+    padding: 12px 25px; 
+    border: none; 
+border-radius: 8px; 
+cursor: pointer; 
+} 
+/* Common section styling */ 
+section { 
+padding: 50px 5%; 
+text-align: center; 
+} 
+section h2 { 
+margin-bottom: 25px; 
+} 
+/* FLEXBOX */ 
+.flex-container { 
+display: flex; 
+justify-content: center; 
+align-items: stretch; 
+flex-wrap: wrap; 
+gap: 20px; 
+} 
+.feature { 
+flex: 1 1 220px; 
+background-color: white; 
+padding: 30px; 
+border-radius: 12px; 
+box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+} 
+/* CSS GRID */ 
+.grid-container { 
+display: grid; 
+grid-template-columns: 
+repeat(2, 1fr); 
+ 
+    gap: 20px; 
+} 
+ 
+.course { 
+    background-color: #dbeafe; 
+    padding: 35px; 
+    border-radius: 12px; 
+} 
+ 
+/* Footer */ 
+footer { 
+    background-color: #172554; 
+    color: white; 
+    text-align: center; 
+    padding: 25px; 
+} 
+ 
+/* TABLET VIEW */ 
+@media (max-width: 768px) { 
+ 
+    .header { 
+        flex-direction: column; 
+        gap: 15px; 
+    } 
+ 
+    .hero h2 { 
+        font-size: 2rem; 
+    } 
+ 
+    .grid-container { 
+        grid-template-columns: 1fr 1fr; 
+    } 
+ 
+} 
+ 
+/* MOBILE VIEW */ 
+@media (max-width: 480px) { 
+ 
+    .header nav { 
+        display: flex; 
+        flex-wrap: wrap; 
+        justify-content: center; 
+        gap: 12px; 
+    } 
+ 
+    .header nav a { 
+        margin-left: 0; 
+    } 
+ 
+    .hero h2 { 
+        font-size: 1.6rem; 
+    } 
+ 
+    .flex-container { 
+        flex-direction: column; 
+    } 
+ 
+    .grid-container { 
+        grid-template-columns: 1fr; 
+    } 
+ 
+}

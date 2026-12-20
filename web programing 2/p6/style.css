@@ -1,0 +1,19 @@
+body { margin:0; font-family:Arial; } 
+nav { 
+background:#222; color:white; 
+padding:15px; display:flex; 
+justify-content:space-between; 
+position:sticky; top:0; 
+} 
+ul { display:flex; list-style:none; gap:20px; } 
+a { color:white; text-decoration:none; } 
+.dropdown { 
+display:none; position:absolute; 
+background:#333; padding:10px; 
+} 
+.drop:hover .dropdown { display:block; } 
+button { display:none; } 
+@media(max-width:600px) { 
+ul { display:none; flex-direction:column; } 
+button { display:block; } 
+} 

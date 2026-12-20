@@ -1,0 +1,70 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: lightblue;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 30px;
+}
+
+.container div {
+    padding: 30px;
+    border-radius: 15px;
+}
+
+/* Glassmorphism */
+.glass {
+    background: rgba(255,255,255,0.5);
+    backdrop-filter: blur(10px);
+}
+
+/* Neumorphism */
+.neo {
+    background: lightgray;
+    box-shadow: 5px 5px 10px gray;
+}
+
+/* Claymorphism */
+.clay {
+    background: pink;
+    border-radius: 25px;
+    box-shadow: 5px 5px 10px gray;
+}
+
+/* Neo-Brutalism */
+.brutal {
+    background: yellow;
+    border: 3px solid black;
+    box-shadow: 5px 5px black;
+}
+
+/* Gradient */
+.gradient {
+    background: linear-gradient(blue, purple);
+    color: white;
+}
+
+/* Animated Border */
+.animated {
+    background: white;
+    border: 5px solid red;
+    animation: move 2s infinite;
+}
+
+@keyframes move {
+    0% {
+        border-color: red;
+    }
+
+    50% {
+        border-color: blue;
+    }
+
+    100% {
+        border-color: green;
+    }
+}
